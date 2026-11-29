@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 440" width="648" height="440" role="img" aria-label="mistral-large-2512의 Deprecation과 Retirement 일자를 변경 전 06/09/2026, 05/03/2027에서 변경 후 Oct 31, 2026, Apr 30, 2027로 나란히 비교한 그림" font-family='"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif'>
+<title>mistral-large-2512의 Deprecation과 Retirement 일자를 변경 전 06/09/2026, 05/03/2027에서 변경 후 Oct 31, 2026, Apr 30, 2027로 나란히 비교한 그림</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker></defs>
+<rect width="648" height="440" fill="#ffffff"/>
+<rect x="24.0" y="130.0" width="600.0" height="114.0" rx="14" fill="#fafafa" stroke="#c9cdd3" stroke-width="2" stroke-dasharray="7 5" data-mark="group"/>
+<text x="40.0" y="162.0" font-size="25" font-weight="700" fill="#5f6368">변경 전</text>
+<rect x="24.0" y="302.0" width="600.0" height="114.0" rx="14" fill="#fafafa" stroke="#c9cdd3" stroke-width="2" stroke-dasharray="7 5" data-mark="group"/>
+<text x="40.0" y="334.0" font-size="25" font-weight="700" fill="#5f6368">변경 후</text>
+<rect x="24.0" y="16.0" width="272.0" height="56.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="160.0" y="53.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">Deprecation</text>
+<rect x="352.0" y="16.0" width="272.0" height="56.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="488.0" y="53.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">Retirement</text>
+<rect x="38.0" y="174.0" width="244.0" height="56.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="160.0" y="211.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">06/09/2026</text>
+<rect x="366.0" y="174.0" width="244.0" height="56.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="488.0" y="211.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">05/03/2027</text>
+<rect x="38.0" y="346.0" width="244.0" height="56.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="160.0" y="383.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">Oct 31, 2026</text>
+<rect x="366.0" y="346.0" width="244.0" height="56.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="488.0" y="383.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">Apr 30, 2027</text>
+<text x="160.0" y="300.0" font-size="34" font-weight="700" fill="#5f6368" text-anchor="middle">→</text>
+<text x="488.0" y="300.0" font-size="34" font-weight="700" fill="#5f6368" text-anchor="middle">→</text>
+</svg>
