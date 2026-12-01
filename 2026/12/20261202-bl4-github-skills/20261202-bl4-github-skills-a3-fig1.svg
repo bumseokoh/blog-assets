@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 666" width="648" height="666" role="img" aria-label="왼쪽에 skill 이름 여섯 개, 오른쪽에 만들기, 점검, 제거, 성능, 깨뜨리기, 학습이 있고 각 skill이 맡는 일로 이어지는 대응도" font-family='"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif'>
+<title>왼쪽에 skill 이름 여섯 개, 오른쪽에 만들기, 점검, 제거, 성능, 깨뜨리기, 학습이 있고 각 skill이 맡는 일로 이어지는 대응도</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker></defs>
+<rect width="648" height="666" fill="#ffffff"/>
+<rect x="24.0" y="16.0" width="272.0" height="56.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="160.0" y="53.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">animate</text>
+<rect x="24.0" y="130.0" width="272.0" height="56.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="160.0" y="167.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">review</text>
+<rect x="24.0" y="244.0" width="272.0" height="56.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="160.0" y="281.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">remove</text>
+<rect x="24.0" y="358.0" width="272.0" height="56.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="160.0" y="395.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">performance</text>
+<rect x="24.0" y="472.0" width="272.0" height="56.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="160.0" y="509.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">break-ui</text>
+<rect x="24.0" y="586.0" width="272.0" height="56.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="160.0" y="623.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">learn-taste</text>
+<rect x="352.0" y="16.0" width="272.0" height="56.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="488.0" y="53.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">만들기</text>
+<rect x="352.0" y="130.0" width="272.0" height="56.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="488.0" y="167.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">점검</text>
+<rect x="352.0" y="244.0" width="272.0" height="56.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="488.0" y="281.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">제거</text>
+<rect x="352.0" y="358.0" width="272.0" height="56.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="488.0" y="395.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">성능</text>
+<rect x="352.0" y="472.0" width="272.0" height="56.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="488.0" y="509.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">깨뜨리기</text>
+<rect x="352.0" y="586.0" width="272.0" height="56.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="488.0" y="623.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">학습</text>
+<text x="324.0" y="56.0" font-size="34" font-weight="700" fill="#5f6368" text-anchor="middle">→</text>
+<text x="324.0" y="170.0" font-size="34" font-weight="700" fill="#5f6368" text-anchor="middle">→</text>
+<text x="324.0" y="284.0" font-size="34" font-weight="700" fill="#5f6368" text-anchor="middle">→</text>
+<text x="324.0" y="398.0" font-size="34" font-weight="700" fill="#5f6368" text-anchor="middle">→</text>
+<text x="324.0" y="512.0" font-size="34" font-weight="700" fill="#5f6368" text-anchor="middle">→</text>
+<text x="324.0" y="626.0" font-size="34" font-weight="700" fill="#5f6368" text-anchor="middle">→</text>
+</svg>
