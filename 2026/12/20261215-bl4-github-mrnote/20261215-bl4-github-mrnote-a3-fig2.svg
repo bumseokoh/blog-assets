@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 252" width="648" height="252" role="img" aria-label="임베드 SDK 월 요금 막대그래프: Starter 대비 Pro(만든 곳 발표 값)" font-family='"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif'>
+<title>임베드 SDK 월 요금 막대그래프: Starter 대비 Pro(만든 곳 발표 값)</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker></defs>
+<rect width="648" height="252" fill="#ffffff"/>
+<rect x="24.0" y="22.0" width="26.0" height="26.0" rx="4" fill="#b9bec6" data-mark="legend"/>
+<text x="58.0" y="44.0" font-size="25" fill="#5f6368">Starter</text>
+<rect x="175.5" y="22.0" width="26.0" height="26.0" rx="4" fill="#1c5aa6" data-mark="legend"/>
+<text x="209.5" y="44.0" font-size="25" fill="#5f6368">Pro</text>
+<text x="24.0" y="92.0" font-size="26" font-weight="700" fill="#24272b">임베드 SDK 월 요금</text>
+<text x="624.0" y="92.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="end" data-derived="1">약 5.1배</text>
+<rect x="24.0" y="106.0" width="99.3" height="34.0" rx="4" fill="#b9bec6" data-mark="bar"/>
+<text x="133.3" y="133.0" font-size="28" font-weight="700" fill="#24272b">$29</text>
+<rect x="24.0" y="148.0" width="510.3" height="34.0" rx="4" fill="#1c5aa6" data-mark="bar"/>
+<text x="544.3" y="175.0" font-size="28" font-weight="700" fill="#1c5aa6">$149</text>
+<text x="24.0" y="232.0" font-size="25" fill="#5f6368">만든 곳 발표 값</text>
+</svg>
