@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 220" width="648" height="220" role="img" aria-label="백만 입력 토큰당 금액 막대그래프: pplx-v1.3 대비 flash-v1.3" font-family='"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif'>
+<title>백만 입력 토큰당 금액 막대그래프: pplx-v1.3 대비 flash-v1.3</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker></defs>
+<rect width="648" height="220" fill="#ffffff"/>
+<rect x="24.0" y="22.0" width="26.0" height="26.0" rx="4" fill="#b9bec6" data-mark="legend"/>
+<text x="58.0" y="44.0" font-size="25" fill="#5f6368">pplx-v1.3</text>
+<rect x="202.9" y="22.0" width="26.0" height="26.0" rx="4" fill="#1c5aa6" data-mark="legend"/>
+<text x="236.9" y="44.0" font-size="25" fill="#5f6368">flash-v1.3</text>
+<text x="24.0" y="92.0" font-size="26" font-weight="700" fill="#24272b">백만 입력 토큰당 금액</text>
+<text x="624.0" y="92.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="end" data-derived="1">50% 낮음</text>
+<rect x="24.0" y="106.0" width="501.2" height="34.0" rx="4" fill="#b9bec6" data-mark="bar"/>
+<text x="535.2" y="133.0" font-size="28" font-weight="700" fill="#24272b">$0.02</text>
+<rect x="24.0" y="148.0" width="250.6" height="34.0" rx="4" fill="#1c5aa6" data-mark="bar"/>
+<text x="284.6" y="175.0" font-size="28" font-weight="700" fill="#1c5aa6">$0.01</text>
+</svg>
