@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 664" width="648" height="664" role="img" aria-label="변경 전 7장이던 모델 목록이 변경 후 8장이 되면서 새 항목 Gemini Decision이 추가되고, 이 모델을 써 볼 수 있는 Google AI Studio, Gemini API, Gemini Cloud 세 곳으로 이어지는 구조" font-family='"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif'>
+<title>변경 전 7장이던 모델 목록이 변경 후 8장이 되면서 새 항목 Gemini Decision이 추가되고, 이 모델을 써 볼 수 있는 Google AI Studio, Gemini API, Gemini Cloud 세 곳으로 이어지는 구조</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker></defs>
+<rect width="648" height="664" fill="#ffffff"/>
+<rect x="461.3" y="196.0" width="162.7" height="444.0" rx="14" fill="#fafafa" stroke="#c9cdd3" stroke-width="2" stroke-dasharray="7 5" data-mark="group"/>
+<text x="477.3" y="228.0" font-size="25" font-weight="700" fill="#5f6368">Try it in</text>
+<rect x="24.0" y="33.0" width="162.7" height="88.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="105.3" y="70.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">변경 전</text>
+<text x="105.3" y="102.0" font-size="25" fill="#5f6368" text-anchor="middle">7장</text>
+<rect x="242.7" y="33.0" width="162.7" height="88.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="324.0" y="70.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">변경 후</text>
+<text x="324.0" y="102.0" font-size="25" fill="#5f6368" text-anchor="middle">8장</text>
+<rect x="461.3" y="16.0" width="162.7" height="122.0" rx="10" fill="#e6f2eb" stroke="#17663f" stroke-width="2" data-mark="node"/>
+<text x="542.7" y="53.0" font-size="26" font-weight="700" fill="#17663f" text-anchor="middle">Gemini</text>
+<text x="542.7" y="87.0" font-size="26" font-weight="700" fill="#17663f" text-anchor="middle">Decision</text>
+<text x="542.7" y="119.0" font-size="25" fill="#5f6368" text-anchor="middle">New</text>
+<rect x="475.3" y="240.0" width="134.7" height="90.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="542.7" y="277.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">AI</text>
+<text x="542.7" y="311.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">Studio</text>
+<rect x="475.3" y="388.0" width="134.7" height="90.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="542.7" y="425.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">Gemini</text>
+<text x="542.7" y="459.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">API</text>
+<rect x="475.3" y="536.0" width="134.7" height="90.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="542.7" y="573.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">Gemini</text>
+<text x="542.7" y="607.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">Cloud</text>
+<text x="214.7" y="89.0" font-size="34" font-weight="700" fill="#5f6368" text-anchor="middle">→</text>
+<line x1="405.3" y1="77.0" x2="461.3" y2="77.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<rect x="417.1" y="57.0" width="66.1" height="32.0" rx="6" fill="#ffffff"/>
+<text x="425.1" y="82.0" font-size="25" fill="#5f6368">추가</text>
+<line x1="542.7" y1="142.0" x2="542.7" y2="236.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<line x1="542.7" y1="142.0" x2="542.7" y2="384.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<line x1="542.7" y1="142.0" x2="542.7" y2="532.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+</svg>
