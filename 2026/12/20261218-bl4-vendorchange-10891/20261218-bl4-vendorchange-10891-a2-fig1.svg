@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 308" width="648" height="308" role="img" aria-label="종료 후 job 생성과 job 기록 조회는 막히고 기존 fine-tuned 모델 추론만 기반 모델 종료 전까지 가능한 흐름" font-family='"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif'>
+<title>종료 후 job 생성과 job 기록 조회는 막히고 기존 fine-tuned 모델 추론만 기반 모델 종료 전까지 가능한 흐름</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker></defs>
+<rect width="648" height="308" fill="#ffffff"/>
+<text x="168.0" y="38.0" font-size="28" font-weight="700" fill="#24272b" text-anchor="middle">종료 후</text>
+<line x1="24.0" y1="50.0" x2="312.0" y2="50.0" stroke="#c9cdd3" stroke-width="2"/>
+<rect x="24.0" y="66.0" width="288.0" height="56.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="168.0" y="103.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">API 종료</text>
+<line x1="168.0" y1="126.0" x2="93.5" y2="158.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<line x1="168.0" y1="126.0" x2="242.5" y2="158.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<rect x="24.0" y="162.0" width="139.0" height="124.0" rx="10" fill="#fbe9e7" stroke="#b3261e" stroke-width="2" data-mark="node"/>
+<text x="93.5" y="199.0" font-size="25" font-weight="700" fill="#b3261e" text-anchor="middle">job</text>
+<text x="93.5" y="233.0" font-size="25" font-weight="700" fill="#b3261e" text-anchor="middle">생성·기록</text>
+<text x="93.5" y="267.0" font-size="25" font-weight="700" fill="#b3261e" text-anchor="middle">조회 불가</text>
+<rect x="173.0" y="162.0" width="139.0" height="56.0" rx="10" fill="#e6f2eb" stroke="#17663f" stroke-width="2" data-mark="node"/>
+<text x="242.5" y="199.0" font-size="25" font-weight="700" fill="#17663f" text-anchor="middle">추론 가능</text>
+<text x="480.0" y="38.0" font-size="28" font-weight="700" fill="#24272b" text-anchor="middle">추론 기한</text>
+<line x1="336.0" y1="50.0" x2="624.0" y2="50.0" stroke="#c9cdd3" stroke-width="2"/>
+<rect x="336.0" y="66.0" width="288.0" height="56.0" rx="10" fill="#f1f3f4" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="480.0" y="103.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">기존 모델</text>
+<line x1="480.0" y1="126.0" x2="480.0" y2="158.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<rect x="336.0" y="162.0" width="288.0" height="56.0" rx="10" fill="#e6f2eb" stroke="#17663f" stroke-width="2" data-mark="node"/>
+<text x="480.0" y="199.0" font-size="26" font-weight="700" fill="#17663f" text-anchor="middle">기반 모델 종료 전</text>
+</svg>
