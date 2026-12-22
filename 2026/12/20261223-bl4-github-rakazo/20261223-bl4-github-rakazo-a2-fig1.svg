@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 554" width="648" height="554" role="img" aria-label="일정·이메일·웹훅 실행 조건이 기억, 루틴, 앱, 컴퓨터를 가진 봇을 실행하고, 봇의 컴퓨터는 Docker, 클라우드, 내 머신 샌드박스 위에서 동작하는 구조도" font-family='"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif'>
+<title>일정·이메일·웹훅 실행 조건이 기억, 루틴, 앱, 컴퓨터를 가진 봇을 실행하고, 봇의 컴퓨터는 Docker, 클라우드, 내 머신 샌드박스 위에서 동작하는 구조도</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker></defs>
+<rect width="648" height="554" fill="#ffffff"/>
+<rect x="24.0" y="16.0" width="162.7" height="386.0" rx="14" fill="#fafafa" stroke="#c9cdd3" stroke-width="2" stroke-dasharray="7 5" data-mark="group"/>
+<text x="40.0" y="48.0" font-size="25" font-weight="700" fill="#5f6368">실행 조건</text>
+<rect x="242.7" y="16.0" width="162.7" height="514.0" rx="14" fill="#fafafa" stroke="#c9cdd3" stroke-width="2" stroke-dasharray="7 5" data-mark="group"/>
+<text x="258.7" y="48.0" font-size="25" font-weight="700" fill="#5f6368">봇</text>
+<rect x="461.3" y="174.0" width="162.7" height="356.0" rx="14" fill="#fafafa" stroke="#c9cdd3" stroke-width="2" stroke-dasharray="7 5" data-mark="group"/>
+<text x="477.3" y="206.0" font-size="25" font-weight="700" fill="#5f6368">샌드박스</text>
+<rect x="38.0" y="60.0" width="134.7" height="56.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="105.3" y="97.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">일정</text>
+<rect x="38.0" y="218.0" width="134.7" height="56.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="105.3" y="255.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">이메일</text>
+<rect x="38.0" y="332.0" width="134.7" height="56.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="105.3" y="369.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">웹훅</text>
+<rect x="256.7" y="60.0" width="134.7" height="56.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="324.0" y="97.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">기억</text>
+<rect x="256.7" y="218.0" width="134.7" height="56.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="324.0" y="255.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">루틴</text>
+<rect x="256.7" y="332.0" width="134.7" height="56.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="324.0" y="369.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">앱</text>
+<rect x="256.7" y="460.0" width="134.7" height="56.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="324.0" y="497.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">컴퓨터</text>
+<rect x="475.3" y="218.0" width="134.7" height="56.0" rx="10" fill="#e6f2eb" stroke="#17663f" stroke-width="2" data-mark="node"/>
+<text x="542.7" y="255.0" font-size="26" font-weight="700" fill="#17663f" text-anchor="middle">Docker</text>
+<rect x="475.3" y="332.0" width="134.7" height="56.0" rx="10" fill="#e6f2eb" stroke="#17663f" stroke-width="2" data-mark="node"/>
+<text x="542.7" y="369.0" font-size="26" font-weight="700" fill="#17663f" text-anchor="middle">클라우드</text>
+<rect x="475.3" y="460.0" width="134.7" height="56.0" rx="10" fill="#e6f2eb" stroke="#17663f" stroke-width="2" data-mark="node"/>
+<text x="542.7" y="497.0" font-size="26" font-weight="700" fill="#17663f" text-anchor="middle">내 머신</text>
+<line x1="172.7" y1="246.0" x2="256.7" y2="246.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<rect x="206.8" y="226.0" width="66.1" height="32.0" rx="6" fill="#ffffff"/>
+<text x="214.8" y="251.0" font-size="25" fill="#5f6368">실행</text>
+<line x1="391.3" y1="488.0" x2="475.3" y2="488.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<rect x="413.0" y="468.0" width="91.1" height="32.0" rx="6" fill="#ffffff"/>
+<text x="421.0" y="493.0" font-size="25" fill="#5f6368">위에서</text>
+</svg>
