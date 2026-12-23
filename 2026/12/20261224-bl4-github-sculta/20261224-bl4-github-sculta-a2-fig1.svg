@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 368" width="648" height="368" role="img" aria-label="콜드 스타트 시간·12개 모델 완료 토큰 합계 막대그래프: Blender 5.3 bpy 대비 Sculta" font-family='"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif'>
+<title>콜드 스타트 시간·12개 모델 완료 토큰 합계 막대그래프: Blender 5.3 bpy 대비 Sculta</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker></defs>
+<rect width="648" height="368" fill="#ffffff"/>
+<rect x="24.0" y="22.0" width="26.0" height="26.0" rx="4" fill="#b9bec6" data-mark="legend"/>
+<text x="58.0" y="44.0" font-size="25" fill="#5f6368">Blender 5.3 bpy</text>
+<rect x="281.0" y="22.0" width="26.0" height="26.0" rx="4" fill="#1c5aa6" data-mark="legend"/>
+<text x="315.0" y="44.0" font-size="25" fill="#5f6368">Sculta</text>
+<text x="24.0" y="92.0" font-size="26" font-weight="700" fill="#24272b">콜드 스타트 시간</text>
+<text x="624.0" y="92.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="end" data-derived="1">약 98.8% 낮음</text>
+<rect x="24.0" y="106.0" width="408.2" height="34.0" rx="4" fill="#b9bec6" data-mark="bar"/>
+<text x="442.2" y="133.0" font-size="28" font-weight="700" fill="#24272b">1,306.8ms</text>
+<rect x="24.0" y="148.0" width="4.8" height="34.0" rx="4" fill="#1c5aa6" data-mark="bar"/>
+<text x="38.8" y="175.0" font-size="28" font-weight="700" fill="#1c5aa6">15.3ms</text>
+<text x="24.0" y="240.0" font-size="26" font-weight="700" fill="#24272b">12개 모델 완료 토큰 합계</text>
+<text x="624.0" y="240.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="end" data-derived="1">약 71.3% 낮음</text>
+<rect x="24.0" y="254.0" width="408.2" height="34.0" rx="4" fill="#b9bec6" data-mark="bar"/>
+<text x="442.2" y="281.0" font-size="28" font-weight="700" fill="#24272b">294,661토큰</text>
+<rect x="24.0" y="296.0" width="117.1" height="34.0" rx="4" fill="#1c5aa6" data-mark="bar"/>
+<text x="151.1" y="323.0" font-size="28" font-weight="700" fill="#1c5aa6">84,551토큰</text>
+</svg>
