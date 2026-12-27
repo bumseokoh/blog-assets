@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 438" width="648" height="438" role="img" aria-label="Mac 안에서 창·페이지를 고르고 음성이나 글로 요청하면, 제안을 확인·허용한 뒤 실행하고 화면을 다시 보며 다음 제안으로 이어지는 흐름" font-family='"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif'>
+<title>Mac 안에서 창·페이지를 고르고 음성이나 글로 요청하면, 제안을 확인·허용한 뒤 실행하고 화면을 다시 보며 다음 제안으로 이어지는 흐름</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker></defs>
+<rect width="648" height="438" fill="#ffffff"/>
+<rect x="24.0" y="16.0" width="600.0" height="398.0" rx="14" fill="#fafafa" stroke="#c9cdd3" stroke-width="2" stroke-dasharray="7 5" data-mark="group"/>
+<text x="40.0" y="48.0" font-size="25" font-weight="700" fill="#5f6368">Mac 안</text>
+<rect x="38.0" y="60.0" width="80.0" height="158.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="78.0" y="97.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">창·</text>
+<text x="78.0" y="131.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">페이</text>
+<text x="78.0" y="165.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">지</text>
+<text x="78.0" y="199.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">선택</text>
+<rect x="202.0" y="77.0" width="80.0" height="124.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="242.0" y="114.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">음성</text>
+<text x="242.0" y="148.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">·글</text>
+<text x="242.0" y="182.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">요청</text>
+<rect x="366.0" y="94.0" width="80.0" height="90.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="406.0" y="131.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">동작</text>
+<text x="406.0" y="165.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">제안</text>
+<rect x="530.0" y="77.0" width="80.0" height="124.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="570.0" y="114.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">확인</text>
+<text x="570.0" y="148.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">·허</text>
+<text x="570.0" y="182.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">용</text>
+<rect x="530.0" y="310.0" width="80.0" height="56.0" rx="10" fill="#e6f2eb" stroke="#17663f" stroke-width="2" data-mark="node"/>
+<text x="570.0" y="347.0" font-size="26" font-weight="700" fill="#17663f" text-anchor="middle">실행</text>
+<rect x="366.0" y="276.0" width="80.0" height="124.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="406.0" y="313.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">화면</text>
+<text x="406.0" y="347.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">다시</text>
+<text x="406.0" y="381.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">보기</text>
+<line x1="118.0" y1="139.0" x2="202.0" y2="139.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<line x1="282.0" y1="139.0" x2="366.0" y2="139.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<line x1="446.0" y1="139.0" x2="530.0" y2="139.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<line x1="570.0" y1="205.0" x2="570.0" y2="306.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<line x1="530.0" y1="338.0" x2="446.0" y2="338.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<line x1="406.0" y1="272.0" x2="406.0" y2="188.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<rect x="416.0" y="182.4" width="123.0" height="32.0" rx="6" fill="#ffffff"/>
+<text x="424.0" y="207.4" font-size="25" fill="#5f6368">다음 단계</text>
+</svg>
