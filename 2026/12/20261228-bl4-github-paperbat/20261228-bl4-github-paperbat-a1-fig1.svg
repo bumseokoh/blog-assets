@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 276" width="648" height="276" role="img" aria-label="Rust 코어 하나에서 6.3 MB 데스크톱 앱, 36개 명령의 CLI, 23개 도구의 stdio MCP 서버로 갈라지는 구성도" font-family='"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif'>
+<title>Rust 코어 하나에서 6.3 MB 데스크톱 앱, 36개 명령의 CLI, 23개 도구의 stdio MCP 서버로 갈라지는 구성도</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker></defs>
+<rect width="648" height="276" fill="#ffffff"/>
+<rect x="242.7" y="16.0" width="162.7" height="56.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="324.0" y="53.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">Rust 코어</text>
+<rect x="24.0" y="147.0" width="162.7" height="88.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="105.3" y="184.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">데스크톱 앱</text>
+<text x="105.3" y="216.0" font-size="25" fill="#5f6368" text-anchor="middle">6.3 MB</text>
+<rect x="242.7" y="147.0" width="162.7" height="88.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="324.0" y="184.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">CLI</text>
+<text x="324.0" y="216.0" font-size="25" fill="#5f6368" text-anchor="middle">36개 명령</text>
+<rect x="461.3" y="130.0" width="162.7" height="122.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="542.7" y="167.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">stdio MCP</text>
+<text x="542.7" y="201.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">서버</text>
+<text x="542.7" y="233.0" font-size="25" fill="#5f6368" text-anchor="middle">23개 도구</text>
+<line x1="242.7" y1="48.0" x2="186.7" y2="187.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<line x1="324.0" y1="76.0" x2="324.0" y2="143.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<line x1="405.3" y1="48.0" x2="461.3" y2="187.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+</svg>
