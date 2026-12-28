@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 252" width="648" height="252" role="img" aria-label="테스트 1회 실행의 토큰 수 막대그래프: tail -20 사용 대비 Blocks 사용(저장소 자체 제시)" font-family='"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif'>
+<title>테스트 1회 실행의 토큰 수 막대그래프: tail -20 사용 대비 Blocks 사용(저장소 자체 제시)</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker></defs>
+<rect width="648" height="252" fill="#ffffff"/>
+<rect x="24.0" y="22.0" width="26.0" height="26.0" rx="4" fill="#b9bec6" data-mark="legend"/>
+<text x="58.0" y="44.0" font-size="25" fill="#5f6368">tail -20 사용</text>
+<rect x="232.2" y="22.0" width="26.0" height="26.0" rx="4" fill="#1c5aa6" data-mark="legend"/>
+<text x="266.2" y="44.0" font-size="25" fill="#5f6368">Blocks 사용</text>
+<text x="24.0" y="92.0" font-size="26" font-weight="700" fill="#24272b">테스트 1회 실행의 토큰 수</text>
+<text x="624.0" y="92.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="end" data-derived="1">약 80.9% 낮음</text>
+<rect x="24.0" y="106.0" width="473.6" height="34.0" rx="4" fill="#b9bec6" data-mark="bar"/>
+<text x="507.6" y="133.0" font-size="28" font-weight="700" fill="#24272b">397토큰</text>
+<rect x="24.0" y="148.0" width="90.7" height="34.0" rx="4" fill="#1c5aa6" data-mark="bar"/>
+<text x="124.7" y="175.0" font-size="28" font-weight="700" fill="#1c5aa6">76토큰</text>
+<text x="24.0" y="232.0" font-size="25" fill="#5f6368">저장소 자체 제시</text>
+</svg>
