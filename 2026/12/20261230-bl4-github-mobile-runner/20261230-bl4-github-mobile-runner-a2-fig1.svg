@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 640" width="648" height="640" role="img" aria-label="Windows와 Linux는 x86Sim 또는 vphone, macOS는 Xcode Simulator로 iPhone을 실행하고, Android와 함께 Studio, CLI, AI 에이전트가 다루는 구조" font-family='"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif'>
+<title>Windows와 Linux는 x86Sim 또는 vphone, macOS는 Xcode Simulator로 iPhone을 실행하고, Android와 함께 Studio, CLI, AI 에이전트가 다루는 구조</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker></defs>
+<rect width="648" height="640" fill="#ffffff"/>
+<rect x="24.0" y="16.0" width="162.7" height="600.0" rx="14" fill="#fafafa" stroke="#c9cdd3" stroke-width="2" stroke-dasharray="7 5" data-mark="group"/>
+<text x="40.0" y="48.0" font-size="25" font-weight="700" fill="#5f6368">iPhone 방식</text>
+<rect x="38.0" y="60.0" width="134.7" height="154.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="105.3" y="97.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">Window</text>
+<text x="105.3" y="131.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">s</text>
+<text x="105.3" y="163.0" font-size="25" fill="#5f6368" text-anchor="middle">x86Sim·</text>
+<text x="105.3" y="195.0" font-size="25" fill="#5f6368" text-anchor="middle">vphone</text>
+<rect x="38.0" y="272.0" width="134.7" height="120.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="105.3" y="309.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">Linux</text>
+<text x="105.3" y="341.0" font-size="25" fill="#5f6368" text-anchor="middle">x86Sim·</text>
+<text x="105.3" y="373.0" font-size="25" fill="#5f6368" text-anchor="middle">vphone</text>
+<rect x="38.0" y="450.0" width="134.7" height="152.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="105.3" y="487.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">macOS</text>
+<text x="105.3" y="519.0" font-size="25" fill="#5f6368" text-anchor="middle">Xcode</text>
+<text x="105.3" y="551.0" font-size="25" fill="#5f6368" text-anchor="middle">Simulato</text>
+<text x="105.3" y="583.0" font-size="25" fill="#5f6368" text-anchor="middle">r</text>
+<rect x="242.7" y="287.0" width="162.7" height="90.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="324.0" y="324.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">Android·i</text>
+<text x="324.0" y="358.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">Phone</text>
+<rect x="461.3" y="109.0" width="162.7" height="56.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="542.7" y="146.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">Studio</text>
+<rect x="461.3" y="304.0" width="162.7" height="56.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="542.7" y="341.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">CLI</text>
+<rect x="461.3" y="498.0" width="162.7" height="56.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="542.7" y="535.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">AI 에이전트</text>
+<line x1="172.7" y1="141.0" x2="242.7" y2="328.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<line x1="172.7" y1="332.0" x2="242.7" y2="332.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<line x1="172.7" y1="522.0" x2="242.7" y2="336.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<line x1="461.3" y1="141.0" x2="405.3" y2="328.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<line x1="461.3" y1="332.0" x2="405.3" y2="332.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<line x1="461.3" y1="522.0" x2="405.3" y2="336.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+</svg>
