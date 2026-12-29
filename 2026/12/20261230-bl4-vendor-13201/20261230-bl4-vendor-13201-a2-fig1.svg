@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 398" width="648" height="398" role="img" aria-label="Hydrogen에서 Helium으로 바꾸면 최고 지능 점수는 같고, 출력 토큰은 40% 넘게 감소하며, 라이브 코딩 추정 비용은 20%~30% 절감된다는 구조도" font-family='"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif'>
+<title>Hydrogen에서 Helium으로 바꾸면 최고 지능 점수는 같고, 출력 토큰은 40% 넘게 감소하며, 라이브 코딩 추정 비용은 20%~30% 절감된다는 구조도</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker></defs>
+<rect width="648" height="398" fill="#ffffff"/>
+<rect x="24.0" y="162.0" width="600.0" height="212.0" rx="14" fill="#fafafa" stroke="#c9cdd3" stroke-width="2" stroke-dasharray="7 5" data-mark="group"/>
+<text x="40.0" y="194.0" font-size="25" font-weight="700" fill="#5f6368">Helium</text>
+<rect x="242.7" y="16.0" width="162.7" height="88.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="324.0" y="53.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">Hydrogen</text>
+<text x="324.0" y="85.0" font-size="25" fill="#5f6368" text-anchor="middle">비교 기준</text>
+<rect x="38.0" y="206.0" width="134.7" height="154.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="105.3" y="243.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">지능</text>
+<text x="105.3" y="277.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">점수</text>
+<text x="105.3" y="309.0" font-size="25" fill="#5f6368" text-anchor="middle">최고점</text>
+<text x="105.3" y="341.0" font-size="25" fill="#5f6368" text-anchor="middle">동일</text>
+<rect x="256.7" y="206.0" width="134.7" height="154.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="324.0" y="243.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">출력</text>
+<text x="324.0" y="277.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">토큰</text>
+<text x="324.0" y="309.0" font-size="25" fill="#5f6368" text-anchor="middle">40%</text>
+<text x="324.0" y="341.0" font-size="25" fill="#5f6368" text-anchor="middle">넘게 감소</text>
+<rect x="475.3" y="206.0" width="134.7" height="154.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="542.7" y="243.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">라이브</text>
+<text x="542.7" y="277.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">코딩</text>
+<text x="542.7" y="309.0" font-size="25" fill="#5f6368" text-anchor="middle">20%~30</text>
+<text x="542.7" y="341.0" font-size="25" fill="#5f6368" text-anchor="middle">% 절감</text>
+<line x1="324.0" y1="108.0" x2="324.0" y2="202.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<rect x="334.0" y="165.6" width="66.1" height="32.0" rx="6" fill="#ffffff"/>
+<text x="342.0" y="190.6" font-size="25" fill="#5f6368">대비</text>
+</svg>
