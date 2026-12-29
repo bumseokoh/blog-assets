@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 368" width="648" height="368" role="img" aria-label="벤치마크 총비용·HippoCamp 벤치마크의 정확도 막대그래프: Claude Code 대비 AutoRAG" font-family='"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif'>
+<title>벤치마크 총비용·HippoCamp 벤치마크의 정확도 막대그래프: Claude Code 대비 AutoRAG</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker></defs>
+<rect width="648" height="368" fill="#ffffff"/>
+<rect x="24.0" y="22.0" width="26.0" height="26.0" rx="4" fill="#b9bec6" data-mark="legend"/>
+<text x="58.0" y="44.0" font-size="25" fill="#5f6368">Claude Code</text>
+<rect x="241.4" y="22.0" width="26.0" height="26.0" rx="4" fill="#1c5aa6" data-mark="legend"/>
+<text x="275.4" y="44.0" font-size="25" fill="#5f6368">AutoRAG</text>
+<text x="24.0" y="92.0" font-size="26" font-weight="700" fill="#24272b">벤치마크 총비용</text>
+<text x="624.0" y="92.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="end" data-derived="1">약 55.3% 낮음</text>
+<rect x="24.0" y="106.0" width="493.1" height="34.0" rx="4" fill="#b9bec6" data-mark="bar"/>
+<text x="527.1" y="133.0" font-size="28" font-weight="700" fill="#24272b">$3.04</text>
+<rect x="24.0" y="148.0" width="220.6" height="34.0" rx="4" fill="#1c5aa6" data-mark="bar"/>
+<text x="254.6" y="175.0" font-size="28" font-weight="700" fill="#1c5aa6">$1.36</text>
+<text x="24.0" y="240.0" font-size="26" font-weight="700" fill="#24272b">HippoCamp 벤치마크의 정확도</text>
+<text x="624.0" y="240.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="end" data-derived="1">약 2.5% 높음</text>
+<rect x="24.0" y="254.0" width="481.1" height="34.0" rx="4" fill="#b9bec6" data-mark="bar"/>
+<text x="515.1" y="281.0" font-size="28" font-weight="700" fill="#24272b">80.6%</text>
+<rect x="24.0" y="296.0" width="493.1" height="34.0" rx="4" fill="#1c5aa6" data-mark="bar"/>
+<text x="527.1" y="323.0" font-size="28" font-weight="700" fill="#1c5aa6">82.6%</text>
+</svg>
