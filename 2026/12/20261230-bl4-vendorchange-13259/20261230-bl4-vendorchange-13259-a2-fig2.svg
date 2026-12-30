@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 220" width="648" height="220" role="img" aria-label="API 요청 본문 제한 막대그래프: 변경 전 대비 변경 후" font-family='"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif'>
+<title>API 요청 본문 제한 막대그래프: 변경 전 대비 변경 후</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker></defs>
+<rect width="648" height="220" fill="#ffffff"/>
+<rect x="24.0" y="22.0" width="26.0" height="26.0" rx="4" fill="#b9bec6" data-mark="legend"/>
+<text x="58.0" y="44.0" font-size="25" fill="#5f6368">변경 전</text>
+<rect x="167.9" y="22.0" width="26.0" height="26.0" rx="4" fill="#1c5aa6" data-mark="legend"/>
+<text x="201.9" y="44.0" font-size="25" fill="#5f6368">변경 후</text>
+<text x="24.0" y="92.0" font-size="26" font-weight="700" fill="#24272b">API 요청 본문 제한</text>
+<text x="624.0" y="92.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="end" data-derived="1">4배</text>
+<rect x="24.0" y="106.0" width="119.0" height="34.0" rx="4" fill="#b9bec6" data-mark="bar"/>
+<text x="153.0" y="133.0" font-size="28" font-weight="700" fill="#24272b">32MiB</text>
+<rect x="24.0" y="148.0" width="475.9" height="34.0" rx="4" fill="#1c5aa6" data-mark="bar"/>
+<text x="509.9" y="175.0" font-size="28" font-weight="700" fill="#1c5aa6">128MiB</text>
+</svg>
