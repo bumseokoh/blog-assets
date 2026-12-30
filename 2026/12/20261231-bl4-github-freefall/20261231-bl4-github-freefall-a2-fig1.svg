@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 274" width="648" height="274" role="img" aria-label="화면과 음성 입력이 판단 모델의 빠른 판단과 큰 모델의 계획으로 나뉘어 화면 조작으로 이어지는 구조" font-family='"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif'>
+<title>화면과 음성 입력이 판단 모델의 빠른 판단과 큰 모델의 계획으로 나뉘어 화면 조작으로 이어지는 구조</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker></defs>
+<rect width="648" height="274" fill="#ffffff"/>
+<rect x="24.0" y="16.0" width="162.7" height="88.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="105.3" y="53.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">화면·음성</text>
+<text x="105.3" y="85.0" font-size="25" fill="#5f6368" text-anchor="middle">실시간 입력</text>
+<rect x="242.7" y="16.0" width="162.7" height="88.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="324.0" y="53.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">판단 모델</text>
+<text x="324.0" y="85.0" font-size="25" fill="#5f6368" text-anchor="middle">빠른 판단</text>
+<rect x="242.7" y="162.0" width="162.7" height="88.0" rx="10" fill="#ffffff" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="324.0" y="199.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">큰 모델</text>
+<text x="324.0" y="231.0" font-size="25" fill="#5f6368" text-anchor="middle">계획만</text>
+<rect x="461.3" y="16.0" width="162.7" height="88.0" rx="10" fill="#e6f2eb" stroke="#17663f" stroke-width="2" data-mark="node"/>
+<text x="542.7" y="53.0" font-size="26" font-weight="700" fill="#17663f" text-anchor="middle">화면 조작</text>
+<text x="542.7" y="85.0" font-size="25" fill="#5f6368" text-anchor="middle">컴퓨터 제어</text>
+<line x1="186.7" y1="60.0" x2="242.7" y2="60.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<line x1="186.7" y1="64.0" x2="242.7" y2="202.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<line x1="405.3" y1="60.0" x2="461.3" y2="60.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<line x1="405.3" y1="202.0" x2="461.3" y2="64.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+</svg>
