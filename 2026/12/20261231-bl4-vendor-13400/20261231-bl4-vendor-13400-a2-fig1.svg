@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 432" width="648" height="432" role="img" aria-label="비용 조회에 모델 계열 필터를 적용하고 list_amount를 읽어 할인·인센티브 적용 전 비용을 확인하는 흐름" font-family='"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif'>
+<title>비용 조회에 모델 계열 필터를 적용하고 list_amount를 읽어 할인·인센티브 적용 전 비용을 확인하는 흐름</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker></defs>
+<rect width="648" height="432" fill="#ffffff"/>
+<text x="324.0" y="38.0" font-size="28" font-weight="700" fill="#24272b" text-anchor="middle">비용 조회 흐름</text>
+<line x1="104.0" y1="50.0" x2="544.0" y2="50.0" stroke="#c9cdd3" stroke-width="2"/>
+<rect x="104.0" y="66.0" width="440.0" height="56.0" rx="10" fill="#f1f3f4" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="324.0" y="103.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">비용 조회</text>
+<line x1="324.0" y1="126.0" x2="324.0" y2="158.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<rect x="104.0" y="162.0" width="440.0" height="56.0" rx="10" fill="#f1f3f4" stroke="#c9cdd3" stroke-width="2" data-mark="node"/>
+<text x="324.0" y="199.0" font-size="26" font-weight="700" fill="#24272b" text-anchor="middle">모델 계열 필터</text>
+<line x1="324.0" y1="222.0" x2="324.0" y2="254.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<rect x="104.0" y="258.0" width="440.0" height="56.0" rx="10" fill="#e8f0fa" stroke="#1c5aa6" stroke-width="2" data-mark="node"/>
+<text x="324.0" y="295.0" font-size="26" font-weight="700" fill="#1c5aa6" text-anchor="middle">list_amount 읽기</text>
+<line x1="324.0" y1="318.0" x2="324.0" y2="350.0" stroke="#5f6368" stroke-width="2.5" marker-end="url(#ah)" data-mark="arrow"/>
+<rect x="104.0" y="354.0" width="440.0" height="56.0" rx="10" fill="#e6f2eb" stroke="#17663f" stroke-width="2" data-mark="node"/>
+<text x="324.0" y="391.0" font-size="26" font-weight="700" fill="#17663f" text-anchor="middle">할인 전 비용</text>
+</svg>
